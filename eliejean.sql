@@ -19,6 +19,9 @@
 -- Table structure for table `historique_communication`
 --
 
+CREATE DATABASE IF NOT EXISTS `eliejean` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
+USE `eliejean`;
+
 DROP TABLE IF EXISTS `historique_communication`;
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!50503 SET character_set_client = utf8mb4 */;
